@@ -1,0 +1,638 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+} 
+
+html{
+    scroll-behavior: smooth;
+}
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(./back.png);
+    background-position: center;
+    background-size: cover;
+    padding: 0px 5%;
+    overflow: hidden;
+    position: relative;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav{
+    display: flex;
+    justify-content: center; 
+    position: fixed;
+    align-items: start;
+    margin-left: 25vw;
+    z-index: 2;
+}
+
+.Logo{
+    position: absolute;
+    width: 20%;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 40px 13px;
+    font-size: x-large;
+    /* margin-left: 20px; */
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    margin-right: 10px;
+    border: 1px solid white;
+    border-radius: 1px;
+    background: rgb(0, 0, 0, 0.4);
+    padding: 10px 20px;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    
+}
+
+.loginsignup{
+    margin-top: 30px;
+    margin-left: 200px;
+}
+
+.loginbtn{
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    margin-left: 30px;
+    background: rgb(0, 0, 0, 0.4);
+    padding: 13px 35px;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+.signup{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+    color: white;
+    background-color: rgb(51, 0, 51);
+    font-size: 14px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-left: 10px;
+}
+
+.signup:hover{
+    background-color: violet;
+    color: white;
+    box-shadow: 0px 0px 7px 5px pink;
+}
+
+.content{
+    margin-top: 25%;
+    max-width: 500px;
+}
+
+.content .signup{
+    padding: 15px 80px;
+    font-size: 16px;
+    animation-delay: 0.6s;
+}
+
+.content h1{
+    font-size: 70px;
+    color: white;
+    font-weight: 100;
+}
+
+.content h1 span{
+    color: pink;
+}
+
+.content p{
+    margin: 10px 0 30px;
+    color: pink;
+    font-size: large;
+    animation-delay: 0.3s;
+}
+
+.content p span{
+    color: violet;
+    text-decoration: underline;
+}
+
+.animation{
+    opacity: 0;
+    transform: translateY(30px);
+    animation: moveup 0.5s linear forwards;
+}
+
+@keyframes moveup{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.anim{
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: movedown 0.5s linear forwards;
+}
+
+@keyframes movedown{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.ymrngn2{
+    height: 20vh;
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+}
+
+.ymrngn2 img{
+    height: 100px;
+}
+
+.ymrngn2 h1 span{
+    color: rgb(146, 78, 89);
+}
+
+.ymrngn3{
+    height: 40vh;
+    width: 99vw;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.ymrngn3 img{
+    height: 400px;
+    width: 350px;
+}
+
+.ymrngn4{
+    height: 40vh;
+    width: 99vw;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.ymrngn4 img{
+    height: 400px;
+    width: 350px;
+}
+
+.ymrngn5{
+    height: 40vh;
+    width: 99vw;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.ymrngn5 img{
+    height: 400px;
+    width: 350px;
+}
+
+.ymrngn6{
+    height: 40vh;
+    width: 99vw;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.ymrngn6 img{
+    height: 400px;
+    width: 350px;
+}
+
+/* .tailbar{
+    color: rgb(51, 0, 51);
+    font-family: cursive;
+} */
+
+.tailbar1{
+    height: 350px;
+    width: 270px;
+    background-image: url(1.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+
+.tailbar1 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    transition: 1s ease;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tailbar1:hover{
+    scale: 1.1;
+    background-image: url(https://flowermoxie.com/cdn/shop/files/53959495455_82221b2065_b.jpg?v=1756913229&width=1000);
+    background-size: cover;
+}
+
+.tailbar1:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar2{
+    height: 350px;
+    width: 270px;
+    background-image: url(2.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar2 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    transition: 1s ease;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tailbar2:hover{
+    scale: 1.1;
+    background-image: url(https://images.unsplash.com/photo-1752060688454-4346d792e3fb?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000);
+    background-size: cover;
+}
+.tailbar2:hover h1{
+    opacity: 1;
+}
+
+.tailbar3{
+    height: 350px;
+    width: 270px;
+    background-image: url(3.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+
+
+.tailbar3 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    transition: 1s ease;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tailbar3:hover{
+    scale: 1.1;
+    background-image: url(https://3porchfarm.com/cdn/shop/products/IMG-3543.jpg?v=1630497956);
+    background-size: cover;
+}
+.tailbar3:hover h1{
+    opacity: 1;
+}
+
+.tailbar4{
+    height: 350px;
+    width: 270px;
+    background-image: url(4.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar4 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    transition: 1s ease;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tailbar4:hover{
+    scale: 1.1;
+    background-image: url(https://img.freepik.com/free-photo/bouquet-fresh-multicolor-tulip-flowers_158538-26252.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+}
+.tailbar4:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar5{
+    height: 350px;
+    width: 270px;
+    background-image: url(5.webp);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar5 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    transition: 1s ease;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tailbar5:hover{
+    scale: 1.1;
+    background-image: url(https://media.istockphoto.com/id/1437057580/photo/white-easter-lily-flowers-in-garden-lilies-blooming-blossom-white-lilium-in-a-summer-garden.jpg?s=612x612&w=0&k=20&c=1fpGOnBqCtPTVkFxE2gjfYpMaLrArIQWLsYAWMpXT1s=);
+    background-size: cover;
+}
+.tailbar5:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar6{
+    height: 350px;
+    width: 270px;
+    background-image: url(6.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar6 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease;
+    width: 100%;
+}
+.tailbar6:hover{
+    scale: 1.1;
+    background-image: url(https://media.istockphoto.com/id/504757910/photo/pink-roses.jpg?s=612x612&w=0&k=20&c=Re02PVcp1iKfFEt5N3PScFhl3GM47uBH4T29OU_r6Rg=);
+    background-size: cover;
+}
+.tailbar6:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar7{
+    height: 350px;
+    width: 270px;
+    background-image: url(7.webp);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar7 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease;
+    width: 100%;
+}
+.tailbar7:hover{
+    scale: 1.1;
+    background-image: url(https://orchid.love/cdn/shop/files/Orchid_Vanda_Deep_Blue.jpg?v=1734756210);
+    background-size: cover;
+}
+.tailbar7:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar8{
+    height: 350px;
+    width: 270px;
+    background-image: url(8.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar8 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease;
+    width: 100%;
+}
+.tailbar8:hover{
+    scale: 1.1;
+    background-image: url(https://cdn.pixabay.com/photo/2024/06/16/14/54/flowers-8833581_1280.jpg);
+    background-size: cover;
+}
+.tailbar8:hover h1{
+    opacity: 1;
+}
+
+
+.tailbar9{
+    height: 350px;
+    width: 270px;
+    background-image: url(9.png);
+    background-size: contain;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+    transition: 1s ease;
+}
+.tailbar9 h1{
+    opacity: 0;
+    background: rgb(0, 0, 0, 0.6);
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s ease;
+    width: 100%;
+}
+.tailbar9:hover{
+    scale: 1.1;
+    background-image: url(https://media.istockphoto.com/id/518179444/photo/close-up-soft-purple-chrysanthemum-flowers-nature.jpg?s=612x612&w=0&k=20&c=uuH4u9jkdBV5KkQl8iFAtAVnzavU0Y2YHYnYVi-CEQ0=);
+    background-size: cover;
+}
+.tailbar9:hover h1{
+    opacity: 1;
+}
+
+.title{
+    height: 20vh;
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+}
+
+.title img{
+    height: 100px;
+}
+
+.container {
+    width: 99vw;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: wheat;
+}
+
+.grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    transition: 1s;
+    text-decoration-color: #a42834;
+    text-decoration-thickness: 1px;
+}
+
+.card.reverse {
+    flex-direction: row;
+}
+
+.card img {
+    width: 230px;
+    height: 350px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin: 0 20px;
+}
+
+.card .text {
+    max-width: 400px;
+    font-weight: 800;
+}
+
+.card .text h3 {
+    font-size: 14px;
+    color: #a42834;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.card .text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.card:hover{
+    text-decoration: overline;
+    scale: 1.2;
+    text-decoration-color: #a42834;
+    text-decoration-thickness: 3px;
+}
